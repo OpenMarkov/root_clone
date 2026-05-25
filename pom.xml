@@ -283,11 +283,15 @@
             <artifactId>jgrapht-ext</artifactId>
             <version>1.5.2</version>
         </dependency>
-        <!--To enable dark mode-->
         <dependency>
             <groupId>com.formdev</groupId>
             <artifactId>flatlaf</artifactId>
             <version>3.7.1</version>
+        </dependency>
+        <dependency>
+            <groupId>org.openani.jsystemthemedetector</groupId>
+            <artifactId>jSystemThemeDetector</artifactId>
+            <version>3.8</version>
         </dependency>
     </dependencies>
     <dependencyManagement>
